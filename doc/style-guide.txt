@@ -1,0 +1,36 @@
+Collector's Marketplace - Style Guide and Inline Style Justification
+
+1. CSS Control
+Primary layout, typography, colors, spacing, buttons, forms, cards, and navigation
+styles are controlled by /css/styles.css. It was decided to keep the CSS
+simple and not overwhelming, due to lack of design feedback and easier navigation through pages.
+
+2. Inline Style Justification
+One inline style is used:
+- The "View full listing" link spacing on browse.html
+  (style="margin-top: 1.5rem;").
+
+Justification: this is a one-off spacing adjustment specific to a single
+element on a single page, so a dedicated CSS class was not warranted.
+
+3. Color Palette
+--ink:    #1c1b19 (text, header/footer background)
+--paper:  #faf7f0 (page background)
+--paper-alt: #f1ece0 (card background)
+--line:   #d8d2c4 (borders, dividers)
+--muted:  #6b6459 (secondary text)
+--rust:   #b5532c (accent - links, prices, nav border, and hover states)
+
+4. Typography
+Display/headings: Georgia, Times New Roman, serif
+Body text: Arial, sans-serif
+
+5. Layout Notes
+The page uses a simple centered main column with a maximum width of 1050px.
+The body is set up as a vertical flex layout so the footer stays near the bottom
+of short pages instead of leaving empty space after it.
+
+6. Navigation and Interaction
+The hamburger menu is controlled by /script/menu.js. CSS hides the nav by default
+and shows it when the .is-open class is added. Navigation links and .btn buttons
+use light hover/focus effects with the rust accent color.
